@@ -1,0 +1,109 @@
+/* Corpo da página */
+body{
+    background: linear-gradient(to bottom, #fff5f5, #ffe5e5);
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+/* Menu */
+table{
+    margin: auto;
+}
+
+a{
+    color: #b22222;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+}
+
+a:hover{
+    background-color: #b22222;
+    color: white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Títulos */
+h1{
+    color: #8b0000;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2{
+    color: #a00000;
+}
+
+/* Parágrafos */
+p{
+    max-width: 1200px;
+    margin: 25px auto;
+    text-align: justify;
+    font-size: 18px;
+}
+
+/* Imagens */
+img{
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    margin: 15px;
+}
+
+img:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+/* Linhas */
+hr{
+    border: none;
+    height: 3px;
+    background-color: #b22222;
+    margin: 35px 0;
+}
+
+/* Tabelas */
+table{
+    border-collapse: separate;
+    border-spacing: 15px;
+}
+
+td{
+    padding: 10px;
+}
+
+/* Tabelas de custos */
+table[border="1"]{
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    margin-top: 25px;
+}
+
+table[border="1"] td{
+    padding: 20px 40px;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* Rodapé */
+h5{
+    text-align: center;
+    color: #666;
+    margin-top: 50px;
+}
+
+/* Destaque para textos centrais */
+b{
+    color: #8b0000;
+}
+
+/* Espaçamento geral */
+br{
+    margin-bottom: 10px;
+}
